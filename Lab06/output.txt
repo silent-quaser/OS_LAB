@@ -1,0 +1,13 @@
+[C Program Output]
+$ gcc semaphore.c -o semaphore -pthread
+$ ./semaphore
+Child Process Entering Critical Section
+Child Process Leaving Critical Section
+Parent Process Entering Critical Section
+Parent Process Leaving Critical Section
+
+[Shell Script Output]
+$ chmod +x semaphore.sh
+$ ./semaphore.sh
+Entering Critical Section
+Leaving Critical Section

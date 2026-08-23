@@ -1,0 +1,70 @@
+================================================================================
+PROGRAM A: SEQUENTIAL FILE ALLOCATION
+================================================================================
+[C Program Output]
+Enter Starting Block: 10
+Enter File Length (Number of Blocks): 5
+
+Allocated Blocks:
+10 11 12 13 14 
+
+[Shell Script Output]
+$ chmod +x seq_alloc.sh
+$ ./seq_alloc.sh
+Enter Starting Block:
+10
+Enter File Length:
+5
+Allocated Blocks:
+10 11 12 13 14 
+
+================================================================================
+PROGRAM B: INDEXED FILE ALLOCATION
+================================================================================
+[C Program Output]
+Enter Index Block: 5
+Enter Number of Blocks: 4
+Enter Block Numbers:
+12 18 25 30
+
+Index Block : 5
+Allocated Blocks : 12 18 25 30 
+
+[Shell Script Output]
+$ chmod +x index_alloc.sh
+$ ./index_alloc.sh
+Enter Index Block:
+5
+Enter Number of Blocks:
+4
+Enter Block Numbers:
+12
+18
+25
+30
+Index Block : 5
+Allocated Blocks : 12 18 25 30 
+
+================================================================================
+PROGRAM C: LINKED FILE ALLOCATION
+================================================================================
+[C Program Output]
+Enter Number of Blocks: 4
+Enter Block Numbers:
+14 28 35 42
+
+Linked Allocation:
+14 --> 28 --> 35 --> 42 --> NULL
+
+[Shell Script Output]
+$ chmod +x linked_alloc.sh
+$ ./linked_alloc.sh
+Enter Number of Blocks:
+4
+Enter Block Numbers:
+14
+28
+35
+42
+Linked Allocation:
+14 --> 28 --> 35 --> 42 --> NULL

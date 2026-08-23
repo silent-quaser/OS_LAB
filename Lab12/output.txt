@@ -1,0 +1,51 @@
+================================================================================
+PROGRAM A: FIFO (FIRST IN FIRST OUT) PAGE REPLACEMENT
+================================================================================
+[C Program Output]
+Enter Number of Pages: 13
+Enter Reference String:
+7 0 1 2 0 3 0 4 2 3 0 3 2
+Enter Number of Frames: 3
+Total Page Faults = 10
+
+[Shell Script Output]
+$ chmod +x fifo.sh
+$ ./fifo.sh
+FIFO Page Replacement Demonstration
+Reference String: 7 0 1 2 0 3 0 4 2 3 0 3 2
+Frames: 3
+FIFO Algorithm Executed
+
+================================================================================
+PROGRAM B: LRU (LEAST RECENTLY USED) PAGE REPLACEMENT
+================================================================================
+[C Program Output]
+Enter Number of Pages: 13
+Enter Reference String:
+7 0 1 2 0 3 0 4 2 3 0 3 2
+Enter Number of Frames: 3
+Total Page Faults = 9
+
+[Shell Script Output]
+$ chmod +x lru.sh
+$ ./lru.sh
+LRU Page Replacement Demonstration
+Reference String: 7 0 1 2 0 3 0 4 2 3 0 3 2
+LRU Algorithm Executed
+
+================================================================================
+PROGRAM C: OPTIMAL PAGE REPLACEMENT
+================================================================================
+[C Program Output]
+Enter Number of Pages: 13
+Enter Reference String:
+7 0 1 2 0 3 0 4 2 3 0 3 2
+Enter Number of Frames: 3
+Total Page Faults = 7
+
+[Shell Script Output]
+$ chmod +x optimal.sh
+$ ./optimal.sh
+Optimal Page Replacement Demonstration
+Reference String: 7 0 1 2 0 3 0 4 2 3 0 3 2
+Optimal Algorithm Executed

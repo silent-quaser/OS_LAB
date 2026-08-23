@@ -1,0 +1,9 @@
+[C Program Output]
+$ gcc ipc_pipe.c -o ipc_pipe
+$ ./ipc_pipe
+Message received from child: Hello from Child Process
+
+[Shell Script Output]
+$ chmod +x ipc_pipe.sh
+$ ./ipc_pipe.sh
+Parent Received: Message from Child Process

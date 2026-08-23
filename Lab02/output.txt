@@ -1,0 +1,84 @@
+================================================================================
+PROGRAM 1: GREATEST AMONG THREE NUMBERS
+================================================================================
+OUTPUT:
+$ ./greatest.sh
+ENTER THREE NUMBERS
+45 89 23
+89 is greater
+
+================================================================================
+PROGRAM 2: FACTORIAL OF A GIVEN NUMBER
+================================================================================
+OUTPUT:
+$ ./factorial.sh
+ENTER THE NUMBER:
+5
+FACTORIAL OF THE GIVEN NUMBER IS 120
+
+================================================================================
+PROGRAM 3: SUM OF ODD NUMBERS UP TO N
+================================================================================
+OUTPUT:
+$ ./oddsum.sh
+ENTER THE RANGE:
+10
+SUM = 25
+
+================================================================================
+PROGRAM 4: GENERATION OF FIBONACCI NUMBERS
+================================================================================
+OUTPUT:
+$ ./fibonacci.sh
+ENTER THE LIMIT:
+6
+0
+1
+1
+2
+3
+5
+
+================================================================================
+PROGRAM 5: ARITHMETIC CALCULATOR
+================================================================================
+OUTPUT:
+$ ./calculator.sh
+ENTER THE VALUE OF A:
+20
+ENTER THE VALUE OF B:
+5
+ENTER THE OPTION TO PERFORM
+1. ADDITION
+2. SUBTRACTION
+3. MULTIPLICATION
+4. DIVISION
+3
+Result = 100
+
+================================================================================
+PROGRAM 6: LARGEST DIGIT OF A NUMBER
+================================================================================
+OUTPUT:
+$ ./largestdigit.sh
+ENTER THE NUMBER
+58293
+THE LARGEST DIGIT OF THE NUMBER: 9
+
+================================================================================
+PROGRAM 7: PALINDROME STRING CHECK
+================================================================================
+OUTPUT:
+$ ./palindrome.sh
+ENTER THE STRING TO CHECK PALINDROME
+madam
+madam is a palindrome
+
+================================================================================
+PROGRAM 8: REVERSE OF A GIVEN NUMBER
+================================================================================
+OUTPUT:
+$ ./reverse.sh
+ENTER THE NUMBER
+12345
+REVERSE OF THE NUMBER IS 54321

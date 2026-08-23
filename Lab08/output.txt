@@ -1,0 +1,52 @@
+[C Program Output - Case 1: No Deadlock]
+Enter Number of Processes: 5
+Enter Number of Resource Types: 3
+
+Enter Allocation Matrix:
+0 1 0
+2 0 0
+3 0 3
+2 1 1
+0 0 2
+
+Enter Request Matrix:
+0 0 0
+2 0 2
+0 0 0
+1 0 0
+0 0 2
+
+Enter Available Resources:
+0 0 0
+
+Deadlocked Processes:
+No Deadlock Detected
+
+[C Program Output - Case 2: Deadlock Detected]
+Enter Number of Processes: 3
+Enter Number of Resource Types: 2
+
+Enter Allocation Matrix:
+1 0
+0 1
+1 1
+
+Enter Request Matrix:
+0 1
+1 0
+1 0
+
+Enter Available Resources:
+0 0
+
+Deadlocked Processes:
+P0 P1 P2
+
+[Shell Script Output]
+$ chmod +x deadlock.sh
+$ ./deadlock.sh
+Enter number of processes:
+5
+Enter deadlocked process numbers (if any):
+
+No Deadlock Detected

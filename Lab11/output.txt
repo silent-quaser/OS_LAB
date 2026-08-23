@@ -1,0 +1,74 @@
+================================================================================
+PROGRAM A: FIRST FIT MEMORY ALLOCATION
+================================================================================
+[C Program Output]
+Enter Number of Blocks: 5
+Enter Number of Processes: 4
+Enter Block Sizes:
+100 500 200 300 600
+Enter Process Sizes:
+212 417 112 426
+
+Process No	Process Size	Block No
+1		212		2
+2		417		5
+3		112		2
+4		426		Not Allocated
+
+[Shell Script Output]
+$ chmod +x firstfit.sh
+$ ./firstfit.sh
+First Fit Memory Allocation Demonstration
+Memory Blocks: 100 500 200 300 600
+Processes: 212 417 112 426
+Allocation Performed Using First Fit
+
+================================================================================
+PROGRAM B: BEST FIT MEMORY ALLOCATION
+================================================================================
+[C Program Output]
+Enter Number of Blocks: 5
+Enter Number of Processes: 4
+Enter Block Sizes:
+100 500 200 300 600
+Enter Process Sizes:
+212 417 112 426
+
+Process No	Process Size	Block No
+1		212		4
+2		417		2
+3		112		3
+4		426		5
+
+[Shell Script Output]
+$ chmod +x bestfit.sh
+$ ./bestfit.sh
+Best Fit Memory Allocation Demonstration
+Memory Blocks: 100 500 200 300 600
+Processes: 212 417 112 426
+Allocation Performed Using Best Fit
+
+================================================================================
+PROGRAM C: WORST FIT MEMORY ALLOCATION
+================================================================================
+[C Program Output]
+Enter Number of Blocks: 5
+Enter Number of Processes: 4
+Enter Block Sizes:
+100 500 200 300 600
+Enter Process Sizes:
+212 417 112 426
+
+Process No	Process Size	Block No
+1		212		5
+2		417		2
+3		112		5
+4		426		Not Allocated
+
+[Shell Script Output]
+$ chmod +x worstfit.sh
+$ ./worstfit.sh
+Worst Fit Memory Allocation Demonstration
+Memory Blocks: 100 500 200 300 600
+Processes: 212 417 112 426
+Allocation Performed Using Worst Fit

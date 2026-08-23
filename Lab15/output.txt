@@ -1,0 +1,63 @@
+================================================================================
+PROGRAM A: FCFS (FIRST COME FIRST SERVE) DISK SCHEDULING
+================================================================================
+[C Program Output]
+Enter Number of Requests: 8
+Enter Request Queue:
+98 183 37 122 14 124 65 67
+Enter Initial Head Position: 53
+Total Head Movement = 640
+
+[Shell Script Output]
+$ chmod +x fcfs_disk.sh
+$ ./fcfs_disk.sh
+Total Head Movement = 640
+
+================================================================================
+PROGRAM B: SSTF (SHORTEST SEEK TIME FIRST) DISK SCHEDULING
+================================================================================
+[C Program Output]
+Enter Number of Requests: 8
+Enter Request Queue:
+98 183 37 122 14 124 65 67
+Enter Initial Head Position: 53
+Total Head Movement = 236
+
+[Shell Script Output]
+$ chmod +x sstf_disk.sh
+$ ./sstf_disk.sh
+SSTF Disk Scheduling Demonstration
+Request Queue : 98 183 37 122 14 124 65 67
+Initial Head Position : 53
+Total Head Movement calculated using SSTF.
+
+================================================================================
+PROGRAM C: SCAN DISK SCHEDULING (ELEVATOR)
+================================================================================
+[C Program Output]
+SCAN Disk Scheduling
+Initial Head Position : 53
+Head moves towards higher cylinders,
+then reverses direction.
+
+[Shell Script Output]
+$ chmod +x scan_disk.sh
+$ ./scan_disk.sh
+SCAN Disk Scheduling
+Head moves in one direction and then reverses.
+
+================================================================================
+PROGRAM D: C-SCAN (CIRCULAR SCAN) DISK SCHEDULING
+================================================================================
+[C Program Output]
+C-SCAN Disk Scheduling
+Initial Head Position : 53
+Head moves in one direction.
+After reaching the end, it returns to the beginning.
+
+[Shell Script Output]
+$ chmod +x cscan_disk.sh
+$ ./cscan_disk.sh
+C-SCAN Disk Scheduling
+Head moves in one direction only.
+After reaching the end, it returns to the beginning.

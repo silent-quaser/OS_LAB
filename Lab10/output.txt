@@ -1,0 +1,36 @@
+[C Program Output]
+Enter Page Size: 1024
+Enter Number of Pages: 4
+Enter Frame Numbers for Each Page:
+Page 0 -> Frame: 5
+Page 1 -> Frame: 6
+Page 2 -> Frame: 1
+Page 3 -> Frame: 2
+Enter Logical Address: 2500
+
+Page Number : 2
+Offset : 452
+Frame Number : 1
+Physical Address : 1476
+
+[Shell Script Output]
+$ chmod +x paging.sh
+$ ./paging.sh
+Enter Page Size:
+1024
+Enter Number of Pages:
+4
+Enter Frame Number for Page 0:
+5
+Enter Frame Number for Page 1:
+6
+Enter Frame Number for Page 2:
+1
+Enter Frame Number for Page 3:
+2
+Enter Logical Address:
+2500
+Page Number : 2
+Offset : 452
+Frame Number : 1
+Physical Address : 1476

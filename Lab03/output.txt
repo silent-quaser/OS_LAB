@@ -1,0 +1,55 @@
+================================================================================
+PROGRAM 1: PROCESS CREATION USING FORK(), GETPID(), WAIT(), AND EXIT()
+================================================================================
+[C Program Output]
+$ gcc process.c -o process
+$ ./process
+
+CHILD PROCESS
+Child PID : 24521
+Parent PID : 24520
+
+PARENT PROCESS
+Parent PID : 24520
+Parent's Parent PID : 21045
+
+[Shell Script Output]
+$ chmod +x process.sh
+$ ./process.sh
+Parent Process ID : 24520
+Child Process ID : 24522
+Parent Process ID : 24520
+Child Process Completed
+
+================================================================================
+PROGRAM 2: WAIT() SYSTEM CALL
+================================================================================
+[C Program Output]
+$ gcc wait_demo.c -o wait_demo
+$ ./wait_demo
+Child Process Running
+Child Process Completed
+Parent Resumes Execution
+
+[Shell Script Output]
+$ chmod +x wait_demo.sh
+$ ./wait_demo.sh
+Child Process Running
+Child Process Completed
+Parent Resumes Execution
+
+================================================================================
+PROGRAM 3: CLOSE() SYSTEM CALL
+================================================================================
+[C Program Output]
+$ echo "Sample content" > sample.txt
+$ gcc close_demo.c -o close_demo
+$ ./close_demo
+File Opened Successfully
+File Closed Successfully
+
+[Shell Script Output]
+$ chmod +x close_demo.sh
+$ ./close_demo.sh
+File Opened Successfully
+File Closed Successfully
